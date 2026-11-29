@@ -1,0 +1,6 @@
+fastapi[standard]==0.165.0
+pydantic-settings==2.16.3
+google-cloud-firestore==2.24.0
+google-cloud-pubsub==2.32.0
+google-cloud-modelarmor==0.3.0
+google-genai==1.52.0
