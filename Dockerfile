@@ -16,4 +16,4 @@ USER appuser
 
 EXPOSE 8080
 
-CMD ["fastapi", "run", "main.py", "--host", "0.0.0.0", "--port", "8080"]
+CMD ["sh", "-c", "exec fastapi run main.py --host 0.0.0.0 --port ${PORT:-8080}"]
