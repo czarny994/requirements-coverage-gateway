@@ -6,10 +6,10 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-COPY AIGateway/requirements.txt .
+COPY gateway/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY AIGateway/main.py .
+COPY gateway/main.py .
 
 RUN useradd --create-home appuser
 USER appuser
